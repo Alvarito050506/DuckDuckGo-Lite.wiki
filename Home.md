@@ -1,1 +1,2 @@
-Welcome to the DuckDuckGo-Lite wiki!
+¡Bienvenido a la wiki del proyecto DuckDuckGo-Lite!
+
